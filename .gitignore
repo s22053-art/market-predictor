@@ -1,0 +1,19 @@
+# Artefakty modelu (generowane przez train.py)
+model/saved/
+
+# Środowisko wirtualne Pythona
+venv/
+.venv/
+env/
+
+# Pliki cache Pythona
+__pycache__/
+*.pyc
+*.pyo
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
